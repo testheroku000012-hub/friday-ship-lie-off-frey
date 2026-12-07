@@ -7,15 +7,18 @@
 One line, 140 characters or fewer: the most convincing lie a developer
 tells themselves right before shipping on a Friday.
 
-## The entry
+## The entry (v2 — reworked premise)
 
-> The flag's off by default, so this deploy literally cannot break anything — I'm not even really shipping today.
+> I'm not shipping on Friday — I'm just merging to main; if the pipeline deploys it, that's the pipeline's decision, not mine.
 
-**111 characters** (single line, verified by script). The angle is the "technically not
-shipping" self-deception: with the feature flag off, the deploy feels
-risk-free — the lie is that flipping the switch later is a different,
-safer day. It is not. It stays clear of the usual off-by-one and
-works-on-my-machine material the judge brief calls stale.
+**124 characters** (single line, verified by script). The angle is the
+"technically not shipping" self-deception, reworked: the developer
+denies agency by blaming the pipeline — merging to main is framed as
+not shipping at all, and the deploy that follows is the pipeline's
+decision, not theirs. It replaces the v1 flag-off line (gate-rejected
+7 Dec: the flag-off premise is overcrowded in the public pool) and is
+distinct from Shinobu's QA-Monday line and from the usual staging,
+rollback, and hotfix material.
 
 ## Run
 
